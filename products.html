@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products Catalogue — Blooms Sola  | Handcrafted Sola Wood Flowers & Arrangements</title>
+  <meta name="description" content="Explore our complete catalogue of handcrafted sola wood flowers, roses, peonies, dahlias, bridal bouquets, diffuser stems, and custom arrangements.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2378472a'><path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z'/></svg>">
+
+  <!-- Google Fonts: Cormorant Garamond & Lato -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       HEADER: TOP BAR & NAVIGATION BAR
+       ========================================================================= -->
+  <header class="sola-header-wrapper" id="siteHeader">
+    <!-- Top Bar -->
+    <div class="sola-topbar" id="solaTopbar">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+          
+          <!-- Left: Phone number & Quick contact -->
+          <div class="topbar-left d-flex align-items-center gap-3 gap-md-4">
+            <a href="tel:+918617569996" class="topbar-contact-link" id="topbar-phone" title="Call Us Directly">
+              <span class="topbar-icon-pill"><i class="fa-solid fa-phone"></i></span>
+              <span class="topbar-phone-number">+91 8617569996</span>
+            </a>
+            <a href="https://wa.me/918617569996?text=Hello%20Blooms%20Sola,%20I%20would%20like%20to%20inquire%20about%20your%20handcrafted%20sola%20flowers." target="_blank" rel="noopener noreferrer" class="topbar-contact-link d-none d-sm-inline-flex" id="topbar-whatsapp" title="WhatsApp Us">
+              <span class="topbar-icon-pill whatsapp-pill"><i class="fa-brands fa-whatsapp"></i></span>
+              <span>WhatsApp Us</span>
+            </a>
+            <span class="topbar-feature-tag d-none d-lg-inline-flex">
+              <i class="fa-solid fa-seedling me-1"></i> 100% Natural Shola Wood Artisans
+            </span>
+          </div>
+
+          <!-- Right: Social Media Icons -->
+          <div class="topbar-right d-flex align-items-center gap-2 gap-sm-3">
+            <span class="topbar-social-label d-none d-md-inline">Connect with us:</span>
+            <div class="topbar-social-list d-flex align-items-center gap-2">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="topbar-social-icon" aria-label="Facebook" title="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="topbar-social-icon" aria-label="Instagram" title="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="https://wa.me/918617569996" target="_blank" rel="noopener noreferrer" class="topbar-social-icon" aria-label="WhatsApp" title="WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="topbar-social-icon" aria-label="Pinterest" title="Pinterest">
+                <i class="fa-brands fa-pinterest-p"></i>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="topbar-social-icon" aria-label="YouTube" title="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <div class="sola-navbar" id="solaNavbar">
+      <div class="container">
+        <div class="d-flex align-items-center justify-content-between">
+          
+          <!-- Brand Logo -->
+          <a href="index.html" class="brand-logo-wrapper">
+            <img src="assets/images/logo.png" alt="Blooms Sola " class="brand-logo-img">
+            <div>
+              <span class="brand-name">Blooms Sola </span>
+              <span class="brand-sub">Handcrafted Botanical Art</span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation Links -->
+          <nav class="d-none d-lg-flex align-items-center gap-4">
+            <a href="index.html" class="nav-link-custom">Home</a>
+            <a href="about.html" class="nav-link-custom">About</a>
+            <a href="products.html" class="nav-link-custom active">Products</a>
+            <a href="gallery.html" class="nav-link-custom">Gallery</a>
+            <a href="contact.html" class="nav-link-custom">Contact</a>
+          </nav>
+
+          <!-- Right Action Button & Mobile Toggle -->
+          <div class="d-flex align-items-center gap-3">
+            <a href="contact.html" class="btn-sola-primary d-none d-sm-inline-flex">
+              <i class="fa-regular fa-paper-plane"></i>
+              <span>Inquire Now</span>
+            </a>
+            <button class="mobile-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNavDrawer" aria-controls="mobileNavDrawer" aria-label="Toggle Navigation">
+              <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileNavDrawer" aria-labelledby="mobileNavDrawerLabel">
+    <div class="offcanvas-header border-bottom">
+      <div class="d-flex align-items-center gap-2">
+        <img src="assets/images/logo.png" alt="Blooms Sola " class="brand-logo-img" style="height: 38px;">
+        <span class="brand-name fs-4">Blooms Sola </span>
+      </div>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between p-4">
+      <div class="d-flex flex-column gap-3">
+        <a href="index.html" class="nav-link-custom">Home</a>
+        <a href="about.html" class="nav-link-custom">About</a>
+        <a href="products.html" class="nav-link-custom active">Products</a>
+        <a href="gallery.html" class="nav-link-custom">Gallery</a>
+        <a href="contact.html" class="nav-link-custom">Contact</a>
+      </div>
+      <div class="pt-4 border-top">
+        <a href="contact.html" class="btn-sola-primary w-100 mb-3">
+          <i class="fa-solid fa-envelope me-2"></i>Get Custom Quote
+        </a>
+        <div class="text-center text-muted small mb-3">
+          <p class="mb-1"><a href="tel:+918617569996" class="text-decoration-none text-dark fw-bold"><i class="fa-solid fa-phone me-1" style="color: var(--color-primary);"></i> +91 8617569996</a></p>
+          <p class="mb-0">Kolkata, West Bengal, India</p>
+        </div>
+        <!-- Drawer Socials -->
+        <div class="d-flex justify-content-center gap-2 pt-2">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="btn-sola-icon" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-sola-icon" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/918617569996" target="_blank" rel="noopener noreferrer" class="btn-sola-icon" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="btn-sola-icon" aria-label="Pinterest" title="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="btn-sola-icon" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- =========================================================================
+         INNER HERO BANNER
+         ========================================================================= -->
+    <section class="inner-hero-section">
+      <!-- Ambient Backdrops -->
+      <div class="hero-bg-overlay">
+        <div class="hero-gradient-orb hero-orb-1"></div>
+        <div class="hero-gradient-orb hero-orb-2"></div>
+      </div>
+
+      <div class="container position-relative z-2">
+        <div class="eyebrow-badge">
+          <i class="fa-solid fa-shapes"></i> Established &amp; Trusted Since 2016
+        </div>
+        <h1 class="inner-hero-title">
+          Explore Our Handcrafted <br>
+          <span class="highlight">Floral Collections</span>
+        </h1>
+        <p class="inner-hero-lead">
+          A trusted name since 2016 in botanical sculpting — from majestic layered roses to rustic textured bark blossoms, every creation is hand-sculpted petal by petal to bring lasting botanical elegance to your spaces.
+        </p>
+        <div class="breadcrumb-custom">
+          <a href="index.html"><i class="fa-solid fa-house me-1"></i> Home</a>
+          <span class="separator"><i class="fa-solid fa-chevron-right"></i></span>
+          <span class="active">Product Catalogue</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         CATEGORIES OVERVIEW
+         ========================================================================= -->
+    <section class="category-section py-5">
+      <div class="container">
+        
+        <div class="text-center mb-5">
+          <div class="eyebrow-badge">
+            <i class="fa-solid fa-layer-group"></i> Botanical Categories
+          </div>
+          <h2 class="section-title">Curated Floral Series</h2>
+          <p class="section-subtitle">
+            Browse our signature collections crafted for luxury weddings, boutique interior decor, fragrance diffusers, and wholesale export.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          
+          <!-- Category 1: Sola Wood Classics -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="category-card">
+              <div class="category-img-wrapper">
+                <img src="assets/images/sola-wood-flower.webp" alt="Sola Wood Classic Flowers" loading="lazy">
+                <div class="category-overlay">
+                  <span class="category-badge-chip">Signature Series</span>
+                  <h3 class="category-title">Sola Wood Classics</h3>
+                  <p class="category-desc">Our foundational raw ivory blooms, revered for crisp detailing and lightweight elegance.</p>
+                  <a href="#productsCatalog" class="category-link-btn">
+                    <span>View In Catalogue</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Sola Peony Flowers -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="category-card">
+              <div class="category-img-wrapper">
+                <img src="assets/images/sola-peony-bloom.webp" alt="Sola Peony Flowers" loading="lazy">
+                <div class="category-overlay">
+                  <span class="category-badge-chip">Lush & Voluminous</span>
+                  <h3 class="category-title">Sola Peony Blooms</h3>
+                  <p class="category-desc">Multi-layered grand peonies with ruffled inner petals, perfect for luxury bridal bouquets.</p>
+                  <a href="#productsCatalog" class="category-link-btn">
+                    <span>View In Catalogue</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Sola Sunflowers -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="category-card">
+              <div class="category-img-wrapper">
+                <img src="assets/images/sola-sunflower-natural.webp" alt="Sola Sunflower Collection" loading="lazy">
+                <div class="category-overlay">
+                  <span class="category-badge-chip">Warm & Radiant</span>
+                  <h3 class="category-title">Sola Sunflowers</h3>
+                  <p class="category-desc">Detailed centers and pointed sunburst petals that capture vibrant countryside warmth.</p>
+                  <a href="#productsCatalog" class="category-link-btn">
+                    <span>View In Catalogue</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Sola Rose Sculptures -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="category-card">
+              <div class="category-img-wrapper">
+                <img src="assets/images/sola-beauty-rose.webp" alt="Sola Rose Masterpieces" loading="lazy">
+                <div class="category-overlay">
+                  <span class="category-badge-chip">Timeless Romance</span>
+                  <h3 class="category-title">Sola Rose Sculptures</h3>
+                  <p class="category-desc">From tight budding roses to open romantic blooms in soft blush and raw ivory tones.</p>
+                  <a href="#productsCatalog" class="category-link-btn">
+                    <span>View In Catalogue</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Sola Flowers Buka & Tied Sets -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="category-card">
+              <div class="category-img-wrapper">
+                <img src="assets/images/sola-flowers-buka-bouquet.webp" alt="Sola Flowers Buka" loading="lazy">
+                <div class="category-overlay">
+                  <span class="category-badge-chip">Hand-Tied Creations</span>
+                  <h3 class="category-title">Sola Flowers Buka</h3>
+                  <p class="category-desc">Artisanal bouquet bundles accented with preserved greenery and rustic jute wraps.</p>
+                  <a href="#productsCatalog" class="category-link-btn">
+                    <span>View In Catalogue</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 6: Sola Daji Beli & Stems -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="category-card">
+              <div class="category-img-wrapper">
+                <img src="assets/images/sola-beli-collection.webp" alt="Sola Daji Beli Collection" loading="lazy">
+                <div class="category-overlay">
+                  <span class="category-badge-chip">Delicate Jasmine</span>
+                  <h3 class="category-title">Sola Daji Beli & Stems</h3>
+                  <p class="category-desc">Petite starry jasmine blossoms mounted on flexible wire or raw wooden reeds for diffusers.</p>
+                  <a href="#productsCatalog" class="category-link-btn">
+                    <span>View In Catalogue</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 7: Sola Dahlia Artistry -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="category-card">
+              <div class="category-img-wrapper">
+                <img src="assets/images/sola-dahlia-cream-bloom.webp" alt="Sola Dahlia Artistry" loading="lazy">
+                <div class="category-overlay">
+                  <span class="category-badge-chip">Geometric Perfection</span>
+                  <h3 class="category-title">Sola Dahlia Sculptures</h3>
+                  <p class="category-desc">Hundreds of pointed petals aligned in mesmerizing concentric circles of botanical wonder.</p>
+                  <a href="#productsCatalog" class="category-link-btn">
+                    <span>View In Catalogue</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         FULL FILTERABLE PRODUCT CATALOGUE
+         ========================================================================= -->
+    <section id="productsCatalog" class="products-section py-5" style="background-color: var(--color-surface);">
+      <div class="container">
+        
+        <div class="text-center mb-4">
+          <div class="eyebrow-badge blush">
+            <i class="fa-solid fa-flower"></i> Full Collection • Trusted Since 2016
+          </div>
+          <h2 class="section-title">Complete Floral Catalogue</h2>
+          <p class="section-subtitle">
+            Trusted by customers since 2016 for dependable craftsmanship — filter by botanical variety to explore individual product specifications, diameters, and order directly from our artisan workshop.
+          </p>
+        </div>
+
+        <!-- Filter Pills Nav -->
+        <div class="filter-pills-nav">
+          <button class="filter-btn active" data-filter="all">All Blooms</button>
+          <button class="filter-btn" data-filter="roses">Roses & Buds</button>
+          <button class="filter-btn" data-filter="peonies">Peonies & Dahlias</button>
+          <button class="filter-btn" data-filter="sunflowers">Meadow & Wild</button>
+          <button class="filter-btn" data-filter="banquets">Banquets & Vases</button>
+          <button class="filter-btn" data-filter="bouquets">Bridal Bouquets</button>
+          <button class="filter-btn" data-filter="bark">Raw Bark & Skin</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="row g-4" id="productsGrid">
+          
+          <!-- Product 1: Blush Rose Dream -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="roses">
+            <div class="product-card" data-size="7cm - 8cm Diameter" data-material="100% Sola Wood Petals" data-desc="Soft blushing outer petals surrounding an intricate spiral core. A perennial favorite for romantic centerpieces and bridal bouquets.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Top Seller</span>
+                <img src="assets/images/sola-rose-blush-soft.webp" alt="Blush Rose Dream Sola Flower" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Rose Sculptures</span>
+                <h4 class="product-title">Blush Rose Dream</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 8cm Bloom</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2: Lush Peony Bloom -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="peonies">
+            <div class="product-card" data-size="9cm - 10cm Diameter" data-material="100% Sola Wood Petals" data-desc="Full-bodied luxury peony featuring over 40 hand-crimped petals. Captures the opulent fullness of fresh peonies without wilting.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Artisan Pick</span>
+                <img src="assets/images/sola-peony-single-bloom.webp" alt="Lush Peony Bloom" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Peony Collection</span>
+                <h4 class="product-title">Lush Peony Bloom</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 10cm Grand</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3: Golden Sunburst -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="sunflowers">
+            <div class="product-card" data-size="8cm Diameter" data-material="Raw Sola Wood & Natural Bark Core" data-desc="Radiant pointed petals with a textured seed head crafted from layered woody curls. Radiates warm natural sunlight.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Rustic Natural</span>
+                <img src="assets/images/sola-sunflower-collection.webp" alt="Golden Sunburst Sola Flower" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Meadow Series</span>
+                <h4 class="product-title">Golden Sunburst</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 8cm Bloom</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4: Classic Wood Bloom -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="roses">
+            <div class="product-card" data-size="7cm Diameter" data-material="Pure Raw Tapioca Shola" data-desc="The quintessential pure ivory sola blossom. Features smooth curled petals and exceptional fragrance oil absorption.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Pure Ivory</span>
+                <img src="assets/images/sola-wood-craft-bloom.webp" alt="Classic Wood Bloom" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Wood Classics</span>
+                <h4 class="product-title">Classic Wood Bloom</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 7cm Bloom</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 5: Natural Sola Crape Ball -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="bark">
+            <div class="product-card" data-size="8cm Sphere" data-material="Spun Sola Shavings & Wood" data-desc="Intricately wound sphere of textured sola wood fibers. Ideal for diffuser bowls, hanging floral installations, and modern vase fillers.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Diffuser Sphere</span>
+                <img src="assets/images/sola-crape-ball-sphere.webp" alt="Natural Sola Crape Ball" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Botanical Spheres</span>
+                <h4 class="product-title">Natural Crape Ball</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 8cm Sphere</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 6: Deluxe Brunch Banquet Set -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="banquets">
+            <div class="product-card" data-size="25cm Height Arrangement" data-material="Assorted Sola Flowers & Dried Grass" data-desc="A full dining centerpiece featuring assorted sola roses, dahlias, and preserved wheat stems in a bespoke wooden vessel.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Full Arrangement</span>
+                <img src="assets/images/sola-brunch-banquet-set.webp" alt="Deluxe Brunch Banquet Set" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Banquets & Tables</span>
+                <h4 class="product-title">Brunch Banquet Set</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 25cm Centerpiece</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 7: Jasmine Daji Beli Stem -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="banquets">
+            <div class="product-card" data-size="6cm Flower on 20cm Reed" data-material="Sola Wood & Natural Reed Stick" data-desc="Delicate jasmine-inspired star flower mounted on a porous wooden reed stick. Simply place in fragrance oil for continuous natural diffusion.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Diffuser Ready</span>
+                <img src="assets/images/sola-daji-beli-wooden-stick.webp" alt="Jasmine Daji Beli Stem" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Diffuser Stems</span>
+                <h4 class="product-title">Daji Beli Reed Stem</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 20cm Stem</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 9: Dual-Tone Sola Skin Hazel -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="bark">
+            <div class="product-card" data-size="7.5cm Diameter" data-material="Raw Sola with Bark Edging" data-desc="Features the natural brown outer bark preserved on the petal edges. Gives a rich woodland rustic aesthetic to autumn and boho arrangements.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Bark Skin</span>
+                <img src="assets/images/sola-skin-hazel-flowers.webp" alt="Dual Tone Sola Skin Hazel" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Bark & Skin</span>
+                <h4 class="product-title">Sola Skin Hazel Bloom</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 7.5cm Bloom</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 10: Grand Ninja Rose -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="roses">
+            <div class="product-card" data-size="8cm - 9cm Diameter" data-material="High Density Sola Wood" data-desc="Curved spiral petals with sharp botanical definition. Specially crafted to resist crushing during transit and handling.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Durable Sculpt</span>
+                <img src="assets/images/sola-ninja-rose-8cm.webp" alt="Grand Ninja Rose" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Rose Sculptures</span>
+                <h4 class="product-title">Grand Ninja Rose</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 8cm Bloom</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 11: Botanical Dillenia Indica -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="sunflowers">
+            <div class="product-card" data-size="9cm Diameter" data-material="Layered Sola Shavings" data-desc="Inspired by wild tropical forest blossoms. Curved cupped petals create an organic sculptural bowl shape.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Tropical Wild</span>
+                <img src="assets/images/sola-dillenia-indica-bloom.webp" alt="Botanical Dillenia Indica" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Wild Flora</span>
+                <h4 class="product-title">Dillenia Forest Bloom</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 9cm Bloom</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 12: Signature Boho Chic Bouquet -->
+          <div class="col-sm-6 col-md-4 col-lg-3 product-grid-item" data-category="bouquets">
+            <div class="product-card" data-size="30cm Hand-Tied Bridal" data-material="25+ Blooms Sola  & Preserved Fillers" data-desc="An ethereal wedding bouquet combining soft blush roses, ivory peonies, bunny tails, and dried pampas grass tied with satin ribbon.">
+              <div class="product-img-box">
+                <span class="product-badge-tag">Bridal Keepsake</span>
+                <img src="assets/images/sola-bouquet-boho-chic.webp" alt="Signature Boho Chic Bouquet" loading="lazy">
+                <div class="product-actions-bar">
+                  <button class="product-action-btn btn-quick-view" title="Quick View"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-body">
+                <span class="product-category-name">Bridal & Buka</span>
+                <h4 class="product-title">Boho Chic Keepsake</h4>
+                <div class="product-spec-row">
+                  <span><i class="fa-solid fa-ruler-combined me-1"></i> 30cm Bouquet</span>
+                  <span class="text-success fw-bold"><i class="fa-solid fa-circle-check me-1"></i> In Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         CUSTOM ORDERS & DYEING HIGHLIGHT
+         ========================================================================= -->
+    <section class="py-5" style="background-color: var(--color-bg-alt);">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <div class="eyebrow-badge">
+              <i class="fa-solid fa-palette"></i> Custom Specifications
+            </div>
+            <h3 class="font-serif fs-2 mb-2">Need Custom Sizes, Stemming, or Bespoke Color Dyes?</h3>
+            <p class="text-muted mb-0">
+              We offer bespoke dyeing to any Pantone code, custom wire/reed stemming from 10cm to 40cm, and custom arrangements tailored to your event theme.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="contact.html" class="btn-sola-primary">
+              <i class="fa-solid fa-sliders"></i> Request Custom Specifications
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         CALL TO ACTION BANNER
+         ========================================================================= -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-card-wrapper">
+          <div class="row align-items-center">
+            
+            <div class="col-lg-8">
+              <div class="eyebrow-badge dark mb-3">
+                <i class="fa-solid fa-sparkles"></i> Bring Everlasting Beauty Home
+              </div>
+              <h2 class="cta-title">
+                Ready to Create Your Custom Sola Flower Arrangement?
+              </h2>
+              <p class="cta-subtitle">
+                Whether you need a one-of-a-kind bridal bouquet, home decor centerpieces, or bulk wholesale flower heads, our master florists are here to assist.
+              </p>
+              
+              <div class="d-flex flex-wrap gap-3">
+                <a href="https://wa.me/918617569996?text=Hi%20Blooms%20Sola,%20I%20am%20interested%20in%20your%20handcrafted%20sola%20wood%20flowers" target="_blank" class="btn-sola-light">
+                  <i class="fa-brands fa-whatsapp fs-5 text-success"></i>
+                  <span>Chat on WhatsApp</span>
+                </a>
+                <a href="contact.html" class="btn-sola-outline" style="border-color:#ffffff;color:#ffffff!important;">
+                  <i class="fa-regular fa-envelope"></i>
+                  <span>Send Direct Inquiry</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+              <div class="p-4 rounded-4" style="background: rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.15);">
+                <span class="d-block text-white-50 text-uppercase small tracking-wider mb-1">Direct Master Florist Line</span>
+                <a href="tel:+918617569996" class="text-white font-serif fs-3 fw-bold text-decoration-none d-block mb-2">
+                  <i class="fa-solid fa-phone-volume me-2 fs-4 text-warning"></i>+91 8617569996
+                </a>
+                <span class="d-block text-white-50 small">
+                  <i class="fa-regular fa-clock me-1"></i> Mon - Sat: 9:00 AM - 8:00 PM IST
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="sola-footer">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- Col 1: Brand Info -->
+        <div class="col-lg-4 col-md-6">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <img src="assets/images/logo.png" alt="Blooms Sola " class="brand-logo-img" style="height: 48px; background: rgba(255, 255, 255, 0.08); padding: 4px 8px; border-radius: 8px;">
+            <span class="footer-brand-title mb-0">Blooms Sola </span>
+          </div>
+          <div class="mb-3">
+            <span class="badge bg-white bg-opacity-10 text-white-50 border border-white border-opacity-10 px-3 py-1 rounded-pill small">
+              <i class="fa-solid fa-shield-halved me-1 text-accent"></i> Trusted Company Since 2016
+            </span>
+          </div>
+          <p class="footer-desc">
+            Established &amp; trusted since 2016, Blooms Sola creates handcrafted sola wood flowers bringing everlasting botanical elegance, zero maintenance, and sustainable craftsmanship to celebrations and interior spaces worldwide.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="tel:+918617569996" class="btn-sola-icon" title="Call Us"><i class="fa-solid fa-phone"></i></a>
+            <a href="https://wa.me/918617569996" target="_blank" class="btn-sola-icon" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="mailto:bloomssola61@gmail.com" class="btn-sola-icon" title="Email"><i class="fa-regular fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-heading">Quick Links</h5>
+          <ul class="footer-links-list">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right fs-xs"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right fs-xs"></i> About Us</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-chevron-right fs-xs"></i> Product Catalog</a></li>
+            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right fs-xs"></i> Visual Gallery</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right fs-xs"></i> Contact & Quote</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Product Collections -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-heading">Collections</h5>
+          <ul class="footer-links-list">
+            <li><a href="products.html"><i class="fa-solid fa-seedling fs-xs"></i> Sola Rose Sculptures</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-seedling fs-xs"></i> Sola Peony & Dahlias</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-seedling fs-xs"></i> Sola Sunflowers</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-seedling fs-xs"></i> Brunch Banquets & Centerpieces</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-seedling fs-xs"></i> Sola Daji Beli & Diffusers</a></li>
+            <li><a href="products.html"><i class="fa-solid fa-seedling fs-xs"></i> Raw Bark & Sola Skin</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Workshop & Contact -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-heading">Get In Touch</h5>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <span>Sola Craft Artisan Workshop</span><br>
+              <span class="text-white-50">Kolkata, West Bengal, India</span>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <a href="tel:+918617569996">+91 8617569996</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-regular fa-envelope"></i>
+            <div>
+              <a href="mailto:bloomssola61@gmail.com">bloomssola61@gmail.com</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-regular fa-clock"></i>
+            <div>
+              <span class="text-white-50">Mon – Sat: 9:00 AM – 8:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <p class="mb-0">© 2026 Blooms Sola . All Rights Reserved. Master Crafted Botanical Artistry.</p>
+        <p class="mb-0 text-white-50">Sustainable • 100% Biodegradable • Handcrafted in India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODALS: QUICK VIEW & DIRECT INQUIRY
+       ========================================================================= -->
+
+  <!-- Quick View Modal -->
+  <div class="modal fade" id="quickViewModal" tabindex="-1" aria-labelledby="qvModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content modal-content-custom">
+        <div class="modal-header-custom">
+          <h4 class="modal-title-custom" id="qvModalTitle">Product Quick View</h4>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-6">
+              <div class="rounded-4 overflow-hidden shadow-sm" style="aspect-ratio: 1/1; background: var(--color-bg);">
+                <img id="qvModalImg" src="" alt="Product view" class="w-100 h-100 object-fit-cover">
+              </div>
+            </div>
+            <div class="col-md-6">
+              <span class="eyebrow-badge blush mb-2" id="qvModalCategory">Category</span>
+              <p class="text-muted leading-relaxed mb-4" id="qvModalDesc"></p>
+              
+              <div class="bg-light p-3 rounded-3 mb-4" style="background-color: var(--color-bg)!important; border: 1px solid var(--color-border);">
+                <div class="d-flex justify-content-between mb-2">
+                  <span class="text-muted small">Flower Size / Diameter:</span>
+                  <span class="fw-bold small" id="qvModalSize">8cm</span>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <span class="text-muted small">Craft Material:</span>
+                  <span class="fw-bold small" id="qvModalMaterial">100% Sola Wood</span>
+                </div>
+              </div>
+
+              <div class="d-flex gap-2">
+                <a href="contact.html" class="btn-sola-primary w-100 text-center">
+                  <i class="fa-regular fa-envelope me-2"></i>Contact Us for Details
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/918617569996" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" title="Chat with us on WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <!-- Bootstrap 5 Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom App JS -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
